@@ -4,7 +4,7 @@
 
 # 👋 Hey there, I'm Ashish Basnet
 
-### Software Engineer | React Native Developer | Full-Stack Enthusiast
+### Software Engineer | Full-Stack Enthusiast
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=React+Native+Developer;JavaScript+%26+TypeScript+Enthusiast;Building+Beautiful+Mobile+Experiences;Software+Engineer;Always+Learning+New+Technologies" alt="Typing SVG" />
 
