@@ -1,4 +1,3 @@
-```md
 <!-- ===================== HERO SECTION ===================== -->
 
 <div align="center">
@@ -222,5 +221,4 @@ I'm always interested in connecting with developers, sharing ideas, learning new
 ⭐ Thanks for visiting my profile!
 
 </div>
-```
 
